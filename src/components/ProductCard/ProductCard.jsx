@@ -1,6 +1,7 @@
 import './ProductCard.css'
 
-function ProductCard() {
+function ProductCard({ product }) {
+	console.log(product)
 	return (
 		<article className="col-12 col-md-6 col-lg-4">
 			<div className="card product-card h-100 border-0 shadow-sm">

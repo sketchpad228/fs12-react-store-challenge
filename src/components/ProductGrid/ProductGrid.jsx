@@ -7,7 +7,7 @@ function ProductGrid({ products }) {
       <h2 id="catalog-heading">Product catalog</h2>
       {/* TODO: Accept products as a prop and use map() to render ProductCard components. */}
       {/* {products.map(p => <h1>{p.name}</h1>)} */}
-      {products.map((p => (<ProductCard key={p.id}/>)))}
+      {products.map((product => (<ProductCard key={product.id} product={product}/>)))}
     </section>
   )
 }
