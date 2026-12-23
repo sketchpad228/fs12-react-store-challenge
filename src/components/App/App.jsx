@@ -2,6 +2,8 @@ import Header from '../Header/Header'
 import ProductGrid from '../ProductGrid/ProductGrid'
 import './App.css'
 
+import { products } from '../../data/products'
+
 function App() {
 	return (
 		<div className="app-shell">
@@ -10,7 +12,7 @@ function App() {
 			<main className="container py-5">
 				<h1>TechHub</h1>
 				{/* TODO: Pass products into ProductGrid and render the catalog. */}
-				<ProductGrid />
+				<ProductGrid products={products}/>
 			</main>
 		</div>
 	)

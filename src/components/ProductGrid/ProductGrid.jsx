@@ -1,6 +1,7 @@
 import './ProductGrid.css'
 
-function ProductGrid() {
+function ProductGrid({ products }) {
+  console.log(products)
   return (
     <section aria-labelledby="catalog-heading">
       <h2 id="catalog-heading">Product catalog</h2>
